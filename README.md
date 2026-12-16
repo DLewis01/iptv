@@ -13,7 +13,7 @@ Requirements
 - fzf for the interactive channel picker
 - Internet access to download the playlist and play streams
 
-#PowerShell on Windows
+# PowerShell on Windows
 1. Install VLC and fzf
 Install VLC from videolan.org. The PowerShell script’s default path is:
 C:\Program Files\VideoLAN\VLC\vlc.exe
@@ -45,7 +45,7 @@ Run the script without an argument:
 
 Type part of a channel name to filter the list, select one, and press Enter. Press Esc to quit the picker. The script refreshes the channel list when it is more than one day old.
 
-#Bash on macOS or Linux
+# Bash on macOS or Linux
 1. Install VLC and fzf
 On macOS with Homebrew:
 brew install fzf
@@ -93,7 +93,7 @@ PowerShell:
 Bash:
 ./iptv 'https://example.com/playlist.m3u'
 
-##Troubleshooting
+## Troubleshooting
 fzf is not found
 Install fzf, open a new terminal window, and check that fzf --version works. If it does not, ensure the directory containing fzf is on your PATH.
 VLC is not found
