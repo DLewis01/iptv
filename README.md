@@ -1,5 +1,5 @@
 # iptv
-play thousands of streaming tv channels on your computer
+play thousands of streaming tv channels on your computer, working on Windows, Mac OS and Linux (Unix).
 
 # IPTV Player Installation and Usage
 
@@ -13,7 +13,7 @@ Requirements
 - fzf for the interactive channel picker
 - Internet access to download the playlist and play streams
 
-# PowerShell on Windows
+# Windows
 1. Install VLC and fzf
 Install VLC from videolan.org. The PowerShell script’s default path is:
 C:\Program Files\VideoLAN\VLC\vlc.exe
@@ -45,7 +45,7 @@ Run the script without an argument:
 
 Type part of a channel name to filter the list, select one, and press Enter. Press Esc to quit the picker. The script refreshes the channel list when it is more than one day old.
 
-# Bash on macOS or Linux
+# macOS or Linux
 1. Install VLC and fzf
 On macOS with Homebrew:
 brew install fzf
