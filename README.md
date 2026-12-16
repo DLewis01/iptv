@@ -1,9 +1,9 @@
-# iptv
-play thousands of streaming tv channels on your computer, working on Windows, Mac OS and Linux (Unix).
+# IP TV
+Forget those satellite dishes from the 80s, play thousands of streaming tv channels from around the world on your computer, working on Windows, Mac OS and Linux (Unix). Free!
 
 # IPTV Player Installation and Usage
 
-This guide covers both the PowerShell and Bash IPTV player scripts. Both use VLC to play a selected stream and `fzf` to choose a channel.
+This covers both the PowerShell and Bash IPTV player scripts. Both use VLC or MPV to play a selected channel from all over the world.
 
 Playlist used in the examples:
 
