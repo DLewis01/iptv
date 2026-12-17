@@ -88,10 +88,10 @@ Updating to a different playlist
 Pass a new playlist URL as the first argument to either script. This replaces the saved URL and downloads the new channel list.
 
 PowerShell:
-& "$HOME\Scripts\iptv.ps1" "https://example.com/playlist.m3u"
+& "$HOME\Scripts\iptv.ps1" "https://iptv-org.github.io/iptv/index.m3u"
 
 Bash:
-./iptv 'https://example.com/playlist.m3u'
+./iptv 'https://iptv-org.github.io/iptv/index.m3u'
 
 ## Troubleshooting
 fzf is not found
@@ -103,5 +103,5 @@ The playlist is a directory of independently hosted streams. A listed stream may
 No valid channels were found
 Check your internet connection and confirm the playlist URL is reachable. You can open the URL in a browser to check whether it returns an M3U playlist.
 
-https://iptv-org.github.io/iptv/index.m3u
+
 https://iptv-org.github.io/iptv/index.m3u
